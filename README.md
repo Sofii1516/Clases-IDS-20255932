@@ -1,0 +1,3 @@
+- Katherine Sofía Cabezas Miranda
+- 20255932
+- Sección 1
